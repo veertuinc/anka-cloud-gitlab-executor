@@ -4,12 +4,10 @@ on:
   pull_request:
     branches:
       - edge
-      - master
       - 'release/**'
   push:
     branches:
       - edge
-      - master
       - 'release/**'
 
 jobs:
